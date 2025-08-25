@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".RoleSelectionActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Como você quer usar o app?"
+        android:textSize="22sp"
+        android:textAlignment="center"
+        android:layout_marginBottom="40dp"/>
+
+    <Button
+        android:id="@+id/buttonDriver"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Sou Motorista"
+        android:textSize="18sp"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/buttonOwner"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Sou Locador"
+        android:textSize="18sp"/>
+
+</LinearLayout>

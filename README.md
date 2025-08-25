@@ -53,10 +53,9 @@ Este é um projeto de estudo, mas sugestões e melhorias são sempre bem-vindas.
 
 ## 👨‍💻 Autor
 
-**Pedro Gribas**
+**Pedro Grcia Ribas**
 
-* [Seu perfil do LinkedIn](https://www.linkedin.com/in/seu-perfil/)
-* [Seu Twitter ou outro link relevante]
+* [LinkedIn](https://www.linkedin.com/in/pedrogribas/)
 
 ## 📜 Licença
 
